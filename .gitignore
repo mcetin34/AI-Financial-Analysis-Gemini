@@ -1,0 +1,5 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+.ipynb_checkpoints/
+all_stocks_5yr.csv

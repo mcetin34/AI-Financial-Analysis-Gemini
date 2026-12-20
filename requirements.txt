@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+seaborn
+notebook
+google-genai==3.12.0
